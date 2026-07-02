@@ -96,8 +96,8 @@ function ProblemDetail() {
           </span>
         </p>
         <hr />
-        <div style={{ marginTop: '16px', lineHeight: '1.8', color: '#ccc', fontSize: '14px' }}>
-          {problem.statement}
+        <div style={{ marginTop: '16px', lineHeight: '1.8', color: '#ccc', fontSize: '14px', whiteSpace: 'pre-wrap' }}>
+        {problem.statement}
         </div>
         <hr style={{ marginTop: '20px' }} />
         <p style={{ fontSize: '13px', color: '#555', marginTop: '12px' }}>
