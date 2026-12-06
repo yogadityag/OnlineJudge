@@ -2,6 +2,8 @@
 
 A full-stack competitive programming platform built with the MERN stack. Users solve coding problems and submit solutions that are automatically evaluated against hidden test cases inside isolated Docker containers.
 
+[![Online Judge demo](https://cdn.loom.com/sessions/thumbnails/cc30bbcbd20044b19b0d9bbd6cb2d3d4-with-play.gif)](https://www.loom.com/share/cc30bbcbd20044b19b0d9bbd6cb2d3d4)
+
 ---
 
 ## Overview
